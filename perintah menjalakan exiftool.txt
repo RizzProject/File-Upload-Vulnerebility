@@ -1,0 +1,3 @@
+─(kielz㉿Kielz)-[~]
+└─$ exiftool -DocumentName="<?php phpinfo() ?>" "/mnt/c/Users/Asus Tuf/Downloads/ucing.jpeg"
+    1 image files updated
